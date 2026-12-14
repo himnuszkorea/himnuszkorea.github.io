@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://himnuszkorea.github.io/sitemap.xml
 Sitemap: https://himnuszkorea.github.io/sanjaemap/sitemap.xml
+Sitemap: https://himnuszkorea.github.io/policy-calc-2027/sitemap.xml
