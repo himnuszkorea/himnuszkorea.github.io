@@ -38,6 +38,13 @@ p.tip{font-size:13px;color:var(--muted);margin:12px 0 0;text-align:center}
 p.tip a{color:inherit}
 p.note{color:var(--muted);font-size:12px;margin-top:22px;line-height:1.6}
 p.note a{color:inherit}
+/* 같이 쓰는 도구 카드(2026-12-16) — 첫 화면에서 2027 제도 계산기로 가는 내부 링크. 제목·H1·구조화 데이터는 그대로 둔다. */
+section.tools{margin-top:22px}
+section.tools h2{font-size:15px;margin:0 0 8px}
+a.tool{display:block;text-decoration:none;color:inherit;border:1px solid var(--muted);border-radius:8px;padding:12px 14px}
+a.tool:hover,a.tool:focus-visible{border-color:var(--gold)}
+a.tool b{display:block;font-size:15px}
+a.tool span{display:block;font-size:13px;color:var(--muted);margin-top:2px;line-height:1.5}
 </style>
 </head>
 <body>
@@ -46,6 +53,13 @@ p.note a{color:inherit}
   <p>산재병원으로 불리는 산재보험 지정의료기관 6,742곳과 소음성 난청 특진 의뢰기관 220곳, 근로복지공단 지사를 한 지도에서 찾습니다.</p>
   <a class="go" href="/sanjaemap/">산재맵 열기</a>
   <p class="tip">다음부터는 <a href="/sanjaemap/">himnuszkorea.github.io/sanjaemap/</a> 을 즐겨찾기하면 바로 열립니다.</p>
+  <section class="tools" aria-labelledby="moreT">
+    <h2 id="moreT">같이 쓰는 도구</h2>
+    <a class="tool" href="/policy-calc-2027/">
+      <b>2027 제도 계산기</b>
+      <span>2027년에 달라지는 8가지 제도(아이맞이지원금·아동기본수당·육아휴직·청년월세·4대보험·최저임금·자립펀드)를 공식 기준으로 계산</span>
+    </a>
+  </section>
   <p class="note">개인이 공공데이터로 만든 참고용 지도이며 근로복지공단 공식 서비스가 아닙니다 · 자료: 공공데이터포털 <a href="https://www.data.go.kr/data/3044320/fileData.do">근로복지공단 산재보험 지정의료기관 현황정보</a>(2025-12-31 기준) · 지정·해지가 수시로 있으니 방문 전 전화로 확인하세요 · 배경지도 © 국토교통부 브이월드</p>
 </main>
 </body>
